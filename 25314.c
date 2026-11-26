@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int n,k;
+    scanf("%d", &n);
+    k = n/4;
+    for(int i = 0; i < k; i++)
+        printf("long ");
+    printf("int\n");
+
+    return 0;
+}
